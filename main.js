@@ -1,34 +1,36 @@
 const calculatorInputField = document.querySelector(".calculator-input");
 const clearButton = document.querySelector(".clear");
 
-const buttonAdd = document.querySelector(".zero");
-const buttonSubtract = document.querySelector(".zero");
-const buttonMultiply = document.querySelector(".zero");
-const buttonDivide = document.querySelector(".zero");
-const buttonModulo
+document.addEventListener("DOMContentLoaded", function() {
+    const buttonNumbers = Array.from(document.querySelectorAll(".zero, .one, .two, .three, .four, .five, .six, .seven, .eight, .nine"));
+    const buttonSigns = Array.from(document.querySelectorAll(".add, .subtract, .multiply, .divide, .modulo, .equal, .decimal, .change-sign, .parenthesis"));
 
-const buttonEqual
-const buttonDecimal
-const buttonChangeSign
-const buttonParenthesis
+    function displayNumbers(buttonNumbers) {
+        buttonNumbers.forEach(button => {
+            button.addEventListener("click", () => {
+                let buttonNumberValue = button.innerHTML;
+                calculatorInputField.value += buttonNumberValue;
+            });
+        });
+    }
 
+    function displaySigns(buttonSigns) {
+        buttonSigns.forEach(button => {
+            button.addEventListener("click", () => {
+                let buttonSignValue = button.innerHTML;
+                calculatorInputField.value += buttonSignValue;
+            });
+        });
+    }
 
-const buttonZero = document.querySelector(".zero");
-const buttonOne = document.querySelector(".one");
-const buttonTwo = document.querySelector(".two");
-const buttonThree = document.querySelector(".three");
-const buttonFour = document.querySelector(".four");
-const buttonFive = document.querySelector(".five");
-const buttonSix = document.querySelector(".six");
-const buttonSeven = document.querySelector(".seven");
-const buttonEight = document.querySelector(".eight");
-const buttonNine = document.querySelector(".nine");
+    displayNumbers(buttonNumbers);
+    displaySigns(buttonSigns);
+});
 
+function clearAllFields(calculatorInputField) {
+    calculatorInputField.value = "";
+}
 
-// getting the clear button to work
 clearButton.addEventListener("click", event => {
     clearAllFields(calculatorInputField);
-})
-
-console.log(buttonOne.innerHTML)
-// we have to add innerHTMl to the buttonOne to display 1,
+});
