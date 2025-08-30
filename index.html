@@ -3,13 +3,43 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script src="main.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
     <title>Document</title>
 </head>
 <body>
-    <button id="multiply">x</button>
-    <button id="plus">+</button>
-    <button id="minus">-</button>
-    <button id="clear">C</button>
+    <div class="calculator-container">
+        <input class="calculator-input" type="number">
+        <div class="rows">
+            <div class="column">
+                <button class="clear">C</button>
+                <button class="seven">7</button>
+                <button class="four">4</button>
+                <button class="one">1</button>
+                <button class="change-sign">+/-</button>
+            </div>
+            <div class="column">
+                <button class="parenthesis">()</button>
+                <button class="eight">8</button>
+                <button class="five">5</button>
+                <button class="two">2</button>
+                <button class="zero">0</button>
+            </div>
+            <div class="column">
+                <button class="modulo">%</button>
+                <button class="nine">9</button>
+                <button class="six">6</button>
+                <button class="three">3</button>
+                <button class="decimal">.</button>
+            </div>
+            <div class="column">
+                <button class="divide">/</button>
+                <button class="multiply">x</button>
+                <button class="subtract">-</button>
+                <button class="add">+</button>
+                <button class="equal">=</button>
+            </div>
+                </div>
+        </div>
 </body>
 </html>
